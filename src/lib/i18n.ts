@@ -53,7 +53,7 @@ const translations: Record<Language, Record<TranslationKey, any>> = {
     next: 'Weiter',
     submit: 'Absenden',
     startOver: 'Neuen Check starten',
-    startHeadline: 'Wie widerstandsf\u00E4hig ist dein Unternehmen gegen Cyberangriffe?',
+    startHeadline: 'Wie widerstandsf\u00E4hig ist\ndein Unternehmen\ngegen Cyberangriffe?',
     startHeadlineB: 'Ist Ihre IT-Sicherheit bereit f\u00FCr die Bedrohungen von morgen?',
     startSubline: 'Kurzer 3-Stufen-Check zu VPN, Web-Anwendungen und Mitarbeiter-Sicherheit – mit konkreten Handlungsempfehlungen.',
     startHook: 'Deutschland ist das drittmeist angegriffene Land der Welt im Cyberspace.',

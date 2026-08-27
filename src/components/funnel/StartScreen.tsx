@@ -42,7 +42,13 @@ const StartScreenComponent = ({
           id="main-heading"
           className="text-5xl md:text-6xl font-bold font-display text-foreground leading-tight"
         >
-          {t(lang, 'startHeadline')}
+          {t(lang, 'startHeadline')
+            .split('\n')
+            .map((line, i) => (
+              <span key={i} className="block">
+                {line}
+              </span>
+            ))}
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground text-balance">
           {t(lang, 'startSubline')}
